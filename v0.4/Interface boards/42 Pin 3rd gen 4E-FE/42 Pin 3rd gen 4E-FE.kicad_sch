@@ -4096,6 +4096,28 @@
 	)
 	(global_label "NE-"
 		(shape input)
+		(at 135.89 105.41 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "398a3592-2785-4ad2-8348-daa1886ec62c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.9271 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "NE-"
+		(shape input)
 		(at 88.9 64.77 0)
 		(fields_autoplaced yes)
 		(effects
@@ -4214,6 +4236,28 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "RSD"
+		(shape input)
+		(at 135.89 80.01 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4da2f712-6b2a-42ef-8334-51dd934b2645")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.6247 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -5590,6 +5634,28 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "TAC"
+		(shape input)
+		(at 123.19 113.03 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f8324c9a-4814-42c6-ad85-a55a1121c1c2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 116.8786 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
