@@ -4762,6 +4762,28 @@
 			)
 		)
 	)
+	(global_label "OX"
+		(shape input)
+		(at 135.89 120.65 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "92942fbc-5556-4417-ab49-358272c29fa9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 141.4152 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "RSD"
 		(shape input)
 		(at 88.9 77.47 0)
